@@ -1,0 +1,81 @@
+region,metric,year,value
+Hong Kong,All items,2021,101.4
+Hong Kong,All items,2022,103.3
+Hong Kong,All items,2023,105.5
+Hong Kong,All items,2024,107.3
+Hong Kong,All items,2025,108.9
+Hong Kong,Food,2021,102.0
+Hong Kong,Food,2022,105.9
+Hong Kong,Food,2023,108.7
+Hong Kong,Food,2024,110.4
+Hong Kong,Food,2025,111.1
+Hong Kong,Housing,2021,100.4
+Hong Kong,Housing,2022,100.7
+Hong Kong,Housing,2023,101.7
+Hong Kong,Housing,2024,103.8
+Hong Kong,Housing,2025,105.8
+Hong Kong,Utilities,2021,116.4
+Hong Kong,Utilities,2022,124.7
+Hong Kong,Utilities,2023,136.7
+Hong Kong,Utilities,2024,136.3
+Hong Kong,Utilities,2025,144.1
+Hong Kong,Transport,2021,101.9
+Hong Kong,Transport,2022,104.8
+Hong Kong,Transport,2023,106.8
+Hong Kong,Transport,2024,108.9
+Hong Kong,Transport,2025,111.9
+Taiwan,All items,2021,100.0
+Taiwan,All items,2022,102.946667
+Taiwan,All items,2023,105.5125
+Taiwan,All items,2024,107.813333
+Taiwan,All items,2025,109.600833
+Taiwan,Food,2021,100.000833
+Taiwan,Food,2022,105.66
+Taiwan,Food,2023,109.918333
+Taiwan,Food,2024,113.981667
+Taiwan,Food,2025,117.415833
+Taiwan,Housing,2021,99.999167
+Taiwan,Housing,2022,102.255
+Taiwan,Housing,2023,104.351667
+Taiwan,Housing,2024,106.636667
+Taiwan,Housing,2025,108.700833
+Taiwan,Rent,2021,100.0
+Taiwan,Rent,2022,101.681667
+Taiwan,Rent,2023,103.875833
+Taiwan,Rent,2024,106.419167
+Taiwan,Rent,2025,108.8675
+Taiwan,Transport & communication,2021,100.0
+Taiwan,Transport & communication,2022,103.4575
+Taiwan,Transport & communication,2023,104.26
+Taiwan,Transport & communication,2024,104.6225
+Taiwan,Transport & communication,2025,103.581667
+Japan,All items,2021,89.116667
+Japan,All items,2022,91.35
+Japan,All items,2023,94.325
+Japan,All items,2024,96.916667
+Japan,All items,2025,100.008333
+Japan,Food,2021,79.5
+Japan,Food,2022,83.025
+Japan,Food,2023,89.741667
+Japan,Food,2024,93.616667
+Japan,Food,2025,99.991667
+Japan,Housing,2021,96.708333
+Japan,Housing,2022,97.333333
+Japan,Housing,2023,98.391667
+Japan,Housing,2024,99.05
+Japan,Housing,2025,100.008333
+Japan,Rent,2021,99.308333
+Japan,Rent,2022,99.375
+Japan,Rent,2023,99.441667
+Japan,Rent,2024,99.683333
+Japan,Rent,2025,100.016667
+Japan,Utilities,2021,86.666667
+Japan,Utilities,2022,99.5
+Japan,Utilities,2023,92.825
+Japan,Utilities,2024,96.558333
+Japan,Utilities,2025,100.0
+Japan,Transport & communication,2021,94.966667
+Japan,Transport & communication,2022,93.525
+Japan,Transport & communication,2023,95.808333
+Japan,Transport & communication,2024,97.375
+Japan,Transport & communication,2025,100.008333

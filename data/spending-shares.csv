@@ -1,0 +1,66 @@
+region,group,period,category,share_pct,source,sample
+Hong Kong,Overall,2024/25,Housing,39.3,HK03,
+Hong Kong,Overall,2024/25,Food,24.1,HK03,
+Hong Kong,Overall,2024/25,Transport,7.7,HK03,
+Hong Kong,Overall,2024/25,Utilities,2.6,HK03,
+Hong Kong,Overall,2024/25,Other,26.299999999999997,HK03,
+Hong Kong,Public housing,2024/25,Housing,17.1,HK03,
+Hong Kong,Public housing,2024/25,Food,41.6,HK03,
+Hong Kong,Public housing,2024/25,Transport,7.6,HK03,
+Hong Kong,Public housing,2024/25,Utilities,4.4,HK03,
+Hong Kong,Public housing,2024/25,Other,29.299999999999997,HK03,
+Hong Kong,Subsidised housing,2024/25,Housing,42.7,HK03,
+Hong Kong,Subsidised housing,2024/25,Food,26.3,HK03,
+Hong Kong,Subsidised housing,2024/25,Transport,6.5,HK03,
+Hong Kong,Subsidised housing,2024/25,Utilities,2.7,HK03,
+Hong Kong,Subsidised housing,2024/25,Other,21.799999999999997,HK03,
+Hong Kong,Private housing,2024/25,Housing,42.8,HK03,
+Hong Kong,Private housing,2024/25,Food,20.5,HK03,
+Hong Kong,Private housing,2024/25,Transport,7.9,HK03,
+Hong Kong,Private housing,2024/25,Utilities,2.2,HK03,
+Hong Kong,Private housing,2024/25,Other,26.60000000000001,HK03,
+Taiwan,All households,2025,Housing,21.825690435757615,TW04 Table 1,
+Taiwan,All households,2025,Food,14.413345545454842,TW04 Table 1,
+Taiwan,All households,2025,Transport,7.677013288830797,TW04 Table 1,
+Taiwan,All households,2025,Utilities,2.263588429775412,TW04 Table 1,
+Taiwan,All households,2025,Other,53.82036230018134,TW04 Table 1,
+Taiwan,One-person households,2025,Housing,34.10631396575756,TW04 Table 1,
+Taiwan,One-person households,2025,Food,11.534353166969897,TW04 Table 1,
+Taiwan,One-person households,2025,Transport,6.489824098237508,TW04 Table 1,
+Taiwan,One-person households,2025,Utilities,2.418377847928128,TW04 Table 1,
+Taiwan,One-person households,2025,Other,45.45113092110691,TW04 Table 1,
+Japan,All households,2025,Housing,7.624672925965831,JP04 Table 1,
+Japan,All households,2025,Food,27.87324919193474,JP04 Table 1,
+Japan,All households,2025,Transport,9.926119747575804,JP04 Table 1,
+Japan,All households,2025,Utilities,7.789364321994767,JP04 Table 1,
+Japan,All households,2025,Other,46.78659381252886,JP04 Table 1,
+Japan,"Working one-person households, 34 or younger · 2025",2025,Housing,19.243409122611244,JP05 Table 2,65.0
+Japan,"Working one-person households, 34 or younger · 2025",2025,Food,23.399637327381782,JP05 Table 2,65.0
+Japan,"Working one-person households, 34 or younger · 2025",2025,Transport,8.17966243548612,JP05 Table 2,65.0
+Japan,"Working one-person households, 34 or younger · 2025",2025,Utilities,4.545682800948528,JP05 Table 2,65.0
+Japan,"Working one-person households, 34 or younger · 2025",2025,Other,44.63160831357233,JP05 Table 2,65.0
+Japan,"Working men, 34 or younger · 2025",2025,Housing,17.342915811088297,JP05 Table 2,43.0
+Japan,"Working men, 34 or younger · 2025",2025,Food,25.842182458198888,JP05 Table 2,43.0
+Japan,"Working men, 34 or younger · 2025",2025,Transport,11.082428864769728,JP05 Table 2,43.0
+Japan,"Working men, 34 or younger · 2025",2025,Utilities,4.536227632736873,JP05 Table 2,43.0
+Japan,"Working men, 34 or younger · 2025",2025,Other,41.19624523320621,JP05 Table 2,43.0
+Japan,"Working women, 34 or younger · 2025",2025,Housing,21.400955315709346,JP05 Table 2,22.0
+Japan,"Working women, 34 or younger · 2025",2025,Food,20.556552492662487,JP05 Table 2,22.0
+Japan,"Working women, 34 or younger · 2025",2025,Transport,4.8393594257642265,JP05 Table 2,22.0
+Japan,"Working women, 34 or younger · 2025",2025,Utilities,4.554752774130093,JP05 Table 2,22.0
+Japan,"Working women, 34 or younger · 2025",2025,Other,48.64837999173385,JP05 Table 2,22.0
+Japan,"Working one-person households, 34 or younger · 2026 Q3",2026 Q3,Housing,16.09914170607812,JP06 Table 2,64.0
+Japan,"Working one-person households, 34 or younger · 2026 Q3",2026 Q3,Food,25.63437846674841,JP06 Table 2,64.0
+Japan,"Working one-person households, 34 or younger · 2026 Q3",2026 Q3,Transport,12.428329538156127,JP06 Table 2,64.0
+Japan,"Working one-person households, 34 or younger · 2026 Q3",2026 Q3,Utilities,4.610264494657558,JP06 Table 2,64.0
+Japan,"Working one-person households, 34 or younger · 2026 Q3",2026 Q3,Other,41.227885794359786,JP06 Table 2,64.0
+Japan,"Working men, 34 or younger · 2026 Q3",2026 Q3,Housing,12.096800180453066,JP06 Table 2,52.0
+Japan,"Working men, 34 or younger · 2026 Q3",2026 Q3,Food,25.984704454398006,JP06 Table 2,52.0
+Japan,"Working men, 34 or younger · 2026 Q3",2026 Q3,Transport,15.527556686967635,JP06 Table 2,52.0
+Japan,"Working men, 34 or younger · 2026 Q3",2026 Q3,Utilities,3.379198487631446,JP06 Table 2,52.0
+Japan,"Working men, 34 or younger · 2026 Q3",2026 Q3,Other,43.011740190549844,JP06 Table 2,52.0
+Japan,"Working women, 34 or younger · 2026 Q3",2026 Q3,Housing,22.158659510407123,JP06 Table 2,12.0
+Japan,"Working women, 34 or younger · 2026 Q3",2026 Q3,Food,25.10799842911376,JP06 Table 2,12.0
+Japan,"Working women, 34 or younger · 2026 Q3",2026 Q3,Transport,7.741851027621416,JP06 Table 2,12.0
+Japan,"Working women, 34 or younger · 2026 Q3",2026 Q3,Utilities,6.469433171881136,JP06 Table 2,12.0
+Japan,"Working women, 34 or younger · 2026 Q3",2026 Q3,Other,38.52205786097657,JP06 Table 2,12.0

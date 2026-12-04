@@ -1,0 +1,35 @@
+region,metric,group,period,previous,current,change,unit,source
+Hong Kong,All items CPI,All consumers,Jan–Sep,108.655556,110.544444,1.74,Index,HK02
+Hong Kong,Food CPI,All consumers,Jan–Sep,111.033333,111.744444,0.64,Index,HK02
+Hong Kong,Housing CPI,All consumers,Jan–Sep,105.555556,106.377778,0.78,Index,HK02
+Hong Kong,Utilities CPI,All consumers,Jan–Sep,144.833333,155.566667,7.41,Index,HK02
+Hong Kong,Transport CPI,All consumers,Jan–Sep,111.433333,116.177778,4.26,Index,HK02
+Taiwan,All items CPI,All consumers,Jan–Sep,109.386667,111.507778,1.94,Index,TW03
+Taiwan,Food CPI,All consumers,Jan–Sep,116.998889,118.403333,1.2,Index,TW03
+Taiwan,Housing CPI,All consumers,Jan–Sep,108.56,110.884444,2.14,Index,TW03
+Taiwan,Rent CPI,All consumers,Jan–Sep,108.597778,110.557778,1.8,Index,TW03
+Taiwan,Transport & communication CPI,All consumers,Jan–Sep,103.931111,105.95,1.94,Index,TW03
+Japan,All items CPI,All consumers,Jan–Sep,99.722222,101.344444,1.63,Index,JP03
+Japan,Food CPI,All consumers,Jan–Sep,99.388889,102.711111,3.34,Index,JP03
+Japan,Housing CPI,All consumers,Jan–Sep,99.888889,100.811111,0.92,Index,JP03
+Japan,Rent CPI,All consumers,Jan–Sep,99.944444,100.422222,0.48,Index,JP03
+Japan,Utilities CPI,All consumers,Jan–Sep,100.111111,98.444444,-1.66,Index,JP03
+Japan,Transport & communication CPI,All consumers,Jan–Sep,99.677778,101.833333,2.16,Index,JP03
+Hong Kong,Median employment earnings,15–24 / Both sexes,Jul–Sep,15000.0,14700.0,-2.0,HKD,HK01
+Hong Kong,Median employment earnings,15–24 / Male,Jul–Sep,16000.0,15000.0,-6.25,HKD,HK01
+Hong Kong,Median employment earnings,15–24 / Female,Jul–Sep,13800.0,13000.0,-5.8,HKD,HK01
+Hong Kong,Median employment earnings,25–34 / Both sexes,Jul–Sep,22500.0,23500.0,4.44,HKD,HK01
+Hong Kong,Median employment earnings,25–34 / Male,Jul–Sep,25000.0,25000.0,0.0,HKD,HK01
+Hong Kong,Median employment earnings,25–34 / Female,Jul–Sep,20300.0,21000.0,3.45,HKD,HK01
+Hong Kong,Median employment earnings,35–44 / Both sexes,Jul–Sep,24800.0,25000.0,0.81,HKD,HK01
+Hong Kong,Median employment earnings,35–44 / Male,Jul–Sep,30000.0,30000.0,0.0,HKD,HK01
+Hong Kong,Median employment earnings,35–44 / Female,Jul–Sep,19000.0,19100.0,0.53,HKD,HK01
+Hong Kong,Median employment earnings,15 and over / Both sexes,Jul–Sep,20500.0,21000.0,2.44,HKD,HK01
+Hong Kong,Median employment earnings,15 and over / Male,Jul–Sep,25000.0,25000.0,0.0,HKD,HK01
+Hong Kong,Median employment earnings,15 and over / Female,Jul–Sep,17900.0,18000.0,0.56,HKD,HK01
+Taiwan,Median regular earnings,25–29,Jan–Sep,35290.0,36419.0,3.2,TWD,TW01 (published YTD change; provisional)
+Taiwan,Median regular earnings,Under 25,Jan–Sep,29086.0,29831.0,2.56,TWD,TW01 (published YTD change; provisional)
+Taiwan,Median regular earnings,Under 30,Jan–Sep,31684.0,32553.0,2.74,TWD,TW01 (published YTD change; provisional)
+Taiwan,Median regular earnings,30–39,Jan–Sep,38975.0,40268.0,3.32,TWD,TW01 (published YTD change; provisional)
+Taiwan,Median regular earnings,All ages,Jan–Sep,38267.0,39429.0,3.04,TWD,TW01 (published YTD change; provisional)
+Japan,Contractual cash earnings index (seasonally adjusted),All workers in covered establishments with 5+ employees,Jan–Sep,106.755556,110.433333,3.45,Index,JP02

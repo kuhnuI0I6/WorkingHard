@@ -1,0 +1,61 @@
+year,age_group,sex,value_jpy,source
+2021,20–24,Both sexes,213100,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,20–24,Male,215400,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,20–24,Female,210700,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,25–29,Both sexes,246200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,25–29,Male,253300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,25–29,Female,236200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,30–34,Both sexes,275800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,30–34,Male,290500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,30–34,Female,248500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,35–39,Both sexes,305000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,35–39,Male,327000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2021,35–39,Female,260000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2021/dl/02.pdf
+2022,20–24,Both sexes,218500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,20–24,Male,220500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,20–24,Female,216300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,25–29,Both sexes,251200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,25–29,Male,259300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,25–29,Female,240800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,30–34,Both sexes,281000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,30–34,Male,297000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,30–34,Female,254000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,35–39,Both sexes,312500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,35–39,Male,335800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2022,35–39,Female,268200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2022/dl/02.pdf
+2023,20–24,Both sexes,224600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,20–24,Male,229300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,20–24,Female,219600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,25–29,Both sexes,258300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,25–29,Male,267800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,25–29,Female,245800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,30–34,Both sexes,286000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,30–34,Male,302100,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,30–34,Female,259600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,35–39,Both sexes,314800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,35–39,Male,337900,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2023,35–39,Female,270100,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2023/dl/02.pdf
+2024,20–24,Both sexes,232500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,20–24,Male,234200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,20–24,Female,230600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,25–29,Both sexes,267200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,25–29,Male,274700,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,25–29,Female,258100,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,30–34,Both sexes,299500,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,30–34,Male,316300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,30–34,Female,271600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,35–39,Both sexes,328700,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,35–39,Male,352300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2024,35–39,Female,284300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/dl/02.pdf
+2025,20–24,Both sexes,242800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,20–24,Male,245700,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,20–24,Female,239600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,25–29,Both sexes,279400,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,25–29,Male,288000,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,25–29,Female,268800,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,30–34,Both sexes,312300,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,30–34,Male,330400,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,30–34,Female,283200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,35–39,Both sexes,340600,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,35–39,Male,366200,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf
+2025,35–39,Female,292400,https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf

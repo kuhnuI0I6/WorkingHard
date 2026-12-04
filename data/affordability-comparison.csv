@@ -1,0 +1,17 @@
+region,age_group,price_category,nominal_wage_change_pct,price_change_pct,wage_relative_to_price_change_pct
+Hong Kong,25–34,All items,18.4211,7.3964,10.2653
+Hong Kong,25–34,Food,18.4211,8.9216,8.7214
+Hong Kong,25–34,Housing,18.4211,5.3785,12.3769
+Hong Kong,25–34,Utilities,18.4211,23.7973,-4.3427
+Hong Kong,25–34,Transport,18.4211,9.8135,7.8383
+Taiwan,25–29,All items,13.7894,9.6008,3.8217
+Taiwan,25–29,Food,13.7894,17.4149,-3.0877
+Taiwan,25–29,Housing,13.7894,8.7017,4.6804
+Taiwan,25–29,Rent,13.7894,8.8675,4.521
+Taiwan,25–29,Transport & communication,13.7894,3.5817,9.8548
+Japan,25–29,All items,13.485,12.2218,1.1256
+Japan,25–29,Food,13.485,25.7757,-9.7719
+Japan,25–29,Housing,13.485,3.4123,9.7403
+Japan,25–29,Rent,13.485,0.7133,12.6813
+Japan,25–29,Utilities,13.485,15.3846,-1.6464
+Japan,25–29,Transport & communication,13.485,5.3089,7.7639

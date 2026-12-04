@@ -1,0 +1,171 @@
+region,age_group,sex,year,value,unit,measure
+Hong Kong,25–34,Both sexes,2021,19000,HKD,median employment earnings
+Hong Kong,25–34,Both sexes,2022,20000,HKD,median employment earnings
+Hong Kong,25–34,Both sexes,2023,20500,HKD,median employment earnings
+Hong Kong,25–34,Both sexes,2024,22000,HKD,median employment earnings
+Hong Kong,25–34,Both sexes,2025,22500,HKD,median employment earnings
+Hong Kong,25–34,Male,2021,20000,HKD,median employment earnings
+Hong Kong,25–34,Male,2022,21300,HKD,median employment earnings
+Hong Kong,25–34,Male,2023,23000,HKD,median employment earnings
+Hong Kong,25–34,Male,2024,24000,HKD,median employment earnings
+Hong Kong,25–34,Male,2025,25000,HKD,median employment earnings
+Hong Kong,25–34,Female,2021,17200,HKD,median employment earnings
+Hong Kong,25–34,Female,2022,18000,HKD,median employment earnings
+Hong Kong,25–34,Female,2023,20000,HKD,median employment earnings
+Hong Kong,25–34,Female,2024,20000,HKD,median employment earnings
+Hong Kong,25–34,Female,2025,20400,HKD,median employment earnings
+Hong Kong,15–24,Both sexes,2021,13000,HKD,median employment earnings
+Hong Kong,15–24,Both sexes,2022,14000,HKD,median employment earnings
+Hong Kong,15–24,Both sexes,2023,15000,HKD,median employment earnings
+Hong Kong,15–24,Both sexes,2024,15000,HKD,median employment earnings
+Hong Kong,15–24,Both sexes,2025,15300,HKD,median employment earnings
+Hong Kong,15–24,Male,2021,13500,HKD,median employment earnings
+Hong Kong,15–24,Male,2022,14000,HKD,median employment earnings
+Hong Kong,15–24,Male,2023,15100,HKD,median employment earnings
+Hong Kong,15–24,Male,2024,15800,HKD,median employment earnings
+Hong Kong,15–24,Male,2025,15700,HKD,median employment earnings
+Hong Kong,15–24,Female,2021,13000,HKD,median employment earnings
+Hong Kong,15–24,Female,2022,13000,HKD,median employment earnings
+Hong Kong,15–24,Female,2023,14400,HKD,median employment earnings
+Hong Kong,15–24,Female,2024,15000,HKD,median employment earnings
+Hong Kong,15–24,Female,2025,15000,HKD,median employment earnings
+Hong Kong,35–44,Both sexes,2021,20000,HKD,median employment earnings
+Hong Kong,35–44,Both sexes,2022,20000,HKD,median employment earnings
+Hong Kong,35–44,Both sexes,2023,21900,HKD,median employment earnings
+Hong Kong,35–44,Both sexes,2024,22500,HKD,median employment earnings
+Hong Kong,35–44,Both sexes,2025,24000,HKD,median employment earnings
+Hong Kong,35–44,Male,2021,25000,HKD,median employment earnings
+Hong Kong,35–44,Male,2022,25000,HKD,median employment earnings
+Hong Kong,35–44,Male,2023,27700,HKD,median employment earnings
+Hong Kong,35–44,Male,2024,29800,HKD,median employment earnings
+Hong Kong,35–44,Male,2025,30000,HKD,median employment earnings
+Hong Kong,35–44,Female,2021,15000,HKD,median employment earnings
+Hong Kong,35–44,Female,2022,16000,HKD,median employment earnings
+Hong Kong,35–44,Female,2023,17200,HKD,median employment earnings
+Hong Kong,35–44,Female,2024,17800,HKD,median employment earnings
+Hong Kong,35–44,Female,2025,18400,HKD,median employment earnings
+Hong Kong,15 and over,Both sexes,2021,18000,HKD,median employment earnings
+Hong Kong,15 and over,Both sexes,2022,19000,HKD,median employment earnings
+Hong Kong,15 and over,Both sexes,2023,20000,HKD,median employment earnings
+Hong Kong,15 and over,Both sexes,2024,20000,HKD,median employment earnings
+Hong Kong,15 and over,Both sexes,2025,20400,HKD,median employment earnings
+Hong Kong,15 and over,Male,2021,20000,HKD,median employment earnings
+Hong Kong,15 and over,Male,2022,21000,HKD,median employment earnings
+Hong Kong,15 and over,Male,2023,22700,HKD,median employment earnings
+Hong Kong,15 and over,Male,2024,24000,HKD,median employment earnings
+Hong Kong,15 and over,Male,2025,25000,HKD,median employment earnings
+Hong Kong,15 and over,Female,2021,15000,HKD,median employment earnings
+Hong Kong,15 and over,Female,2022,15300,HKD,median employment earnings
+Hong Kong,15 and over,Female,2023,16200,HKD,median employment earnings
+Hong Kong,15 and over,Female,2024,17000,HKD,median employment earnings
+Hong Kong,15 and over,Female,2025,17900,HKD,median employment earnings
+Taiwan,25–29,Both sexes,2021,31118,TWD,median regular earnings
+Taiwan,25–29,Both sexes,2022,32228,TWD,median regular earnings
+Taiwan,25–29,Both sexes,2023,33151,TWD,median regular earnings
+Taiwan,25–29,Both sexes,2024,34303,TWD,median regular earnings
+Taiwan,25–29,Both sexes,2025,35409,TWD,median regular earnings
+Taiwan,Under 25,Both sexes,2021,25629,TWD,median regular earnings
+Taiwan,Under 25,Both sexes,2022,26701,TWD,median regular earnings
+Taiwan,Under 25,Both sexes,2023,27481,TWD,median regular earnings
+Taiwan,Under 25,Both sexes,2024,28470,TWD,median regular earnings
+Taiwan,Under 25,Both sexes,2025,29101,TWD,median regular earnings
+Taiwan,Under 30,Both sexes,2021,28215,TWD,median regular earnings
+Taiwan,Under 30,Both sexes,2022,29429,TWD,median regular earnings
+Taiwan,Under 30,Both sexes,2023,30191,TWD,median regular earnings
+Taiwan,Under 30,Both sexes,2024,30893,TWD,median regular earnings
+Taiwan,Under 30,Both sexes,2025,31816,TWD,median regular earnings
+Taiwan,30–39,Both sexes,2021,35324,TWD,median regular earnings
+Taiwan,30–39,Both sexes,2022,36076,TWD,median regular earnings
+Taiwan,30–39,Both sexes,2023,36702,TWD,median regular earnings
+Taiwan,30–39,Both sexes,2024,37840,TWD,median regular earnings
+Taiwan,30–39,Both sexes,2025,39084,TWD,median regular earnings
+Taiwan,All ages,Both sexes,2021,34531,TWD,median regular earnings
+Taiwan,All ages,Both sexes,2022,35167,TWD,median regular earnings
+Taiwan,All ages,Both sexes,2023,36085,TWD,median regular earnings
+Taiwan,All ages,Both sexes,2024,37275,TWD,median regular earnings
+Taiwan,All ages,Both sexes,2025,38407,TWD,median regular earnings
+Taiwan,All ages,Male,2021,36313,TWD,median regular earnings
+Taiwan,All ages,Male,2022,36974,TWD,median regular earnings
+Taiwan,All ages,Male,2023,37766,TWD,median regular earnings
+Taiwan,All ages,Male,2024,38921,TWD,median regular earnings
+Taiwan,All ages,Male,2025,40057,TWD,median regular earnings
+Taiwan,All ages,Female,2021,32466,TWD,median regular earnings
+Taiwan,All ages,Female,2022,33417,TWD,median regular earnings
+Taiwan,All ages,Female,2023,34217,TWD,median regular earnings
+Taiwan,All ages,Female,2024,35283,TWD,median regular earnings
+Taiwan,All ages,Female,2025,36463,TWD,median regular earnings
+Japan,All ages,Both sexes,2021,307400,JPY,mean wage general workers
+Japan,All ages,Both sexes,2022,311800,JPY,mean wage general workers
+Japan,All ages,Both sexes,2023,318300,JPY,mean wage general workers
+Japan,All ages,Both sexes,2024,330400,JPY,mean wage general workers
+Japan,All ages,Both sexes,2025,340600,JPY,mean wage general workers
+Japan,All ages,Male,2021,337200,JPY,mean wage general workers
+Japan,All ages,Male,2022,342000,JPY,mean wage general workers
+Japan,All ages,Male,2023,350900,JPY,mean wage general workers
+Japan,All ages,Male,2024,363100,JPY,mean wage general workers
+Japan,All ages,Male,2025,373400,JPY,mean wage general workers
+Japan,All ages,Female,2021,253600,JPY,mean wage general workers
+Japan,All ages,Female,2022,258900,JPY,mean wage general workers
+Japan,All ages,Female,2023,262600,JPY,mean wage general workers
+Japan,All ages,Female,2024,275300,JPY,mean wage general workers
+Japan,All ages,Female,2025,285900,JPY,mean wage general workers
+Japan,20–24,Both sexes,2021,213100,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Both sexes,2022,218500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Both sexes,2023,224600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Both sexes,2024,232500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Both sexes,2025,242800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Male,2021,215400,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Male,2022,220500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Male,2023,229300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Male,2024,234200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Male,2025,245700,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Female,2021,210700,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Female,2022,216300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Female,2023,219600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Female,2024,230600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,20–24,Female,2025,239600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Both sexes,2021,246200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Both sexes,2022,251200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Both sexes,2023,258300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Both sexes,2024,267200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Both sexes,2025,279400,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Male,2021,253300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Male,2022,259300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Male,2023,267800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Male,2024,274700,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Male,2025,288000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Female,2021,236200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Female,2022,240800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Female,2023,245800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Female,2024,258100,JPY,"mean scheduled monthly earnings, general workers"
+Japan,25–29,Female,2025,268800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Both sexes,2021,275800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Both sexes,2022,281000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Both sexes,2023,286000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Both sexes,2024,299500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Both sexes,2025,312300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Male,2021,290500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Male,2022,297000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Male,2023,302100,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Male,2024,316300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Male,2025,330400,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Female,2021,248500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Female,2022,254000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Female,2023,259600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Female,2024,271600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,30–34,Female,2025,283200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Both sexes,2021,305000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Both sexes,2022,312500,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Both sexes,2023,314800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Both sexes,2024,328700,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Both sexes,2025,340600,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Male,2021,327000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Male,2022,335800,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Male,2023,337900,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Male,2024,352300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Male,2025,366200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Female,2021,260000,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Female,2022,268200,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Female,2023,270100,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Female,2024,284300,JPY,"mean scheduled monthly earnings, general workers"
+Japan,35–39,Female,2025,292400,JPY,"mean scheduled monthly earnings, general workers"
